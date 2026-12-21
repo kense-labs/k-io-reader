@@ -2,6 +2,12 @@
 
 All notable changes to `k-io-reader` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `remaining`, `is_empty`, `peek_byte`, `read_until`, `read_exact`, and `compact` to `io_reader`.
+- Extended E2E tests and formal verification model to cover consuming reads, exact reads, and buffer compaction.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

@@ -8,7 +8,7 @@
 
 ## 功能简介
 
-可追加的预读器，预读不推进游标，未找到分隔符时保留原始数据。
+可追加的预读器，预读不推进游标，未找到分隔符时保留原始数据。支持 `feed`、`remaining`、`is_empty`、`peek_byte`、`peek_until`、`read_until`、`read_exact`、`consume` 与 `compact`。
 
 ## 架构设计
 

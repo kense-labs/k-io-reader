@@ -3,8 +3,15 @@
 建议导入名为 `io_reader`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-peek_until(input, options) -> Result
-reader_diagnostic(error) -> Diagnostic
+feed(s, b)
+remaining(s) -> i64
+is_empty(s) -> bool
+peek_byte(s, out) -> bool
+peek_until(s, sep, out) -> bool
+read_until(s, sep, out) -> bool
+read_exact(s, n, out) -> bool
+consume(s, n) -> bool
+compact(s)
 ```
 
 | 契约 | 含义 |
