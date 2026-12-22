@@ -2,7 +2,14 @@
   "scope": "可追加的预读器，预读不推进游标，未找到分隔符时保留原始数据。",
   "domain": "分隔符在长度 0..12 的 13 个位置，另测全部缺失。",
   "mutant": [
-    "    for i in s.pos..s.data.len { if s.data[i] == sep { out.append(s.data[s.pos..i]); return true; } } return false;",
-    "    for i in s.pos..s.data.len { if s.data[i] != sep { out.append(s.data[s.pos..i]); return true; } } return false;"
-  ]
+    "inline fn peek_until(s: Reader&, sep: u8, out: u8[>..]&) -> bool {\n    let n = s.data.len;\n    for i in s.pos..n {\n        if s.data[i] == sep {",
+    "inline fn peek_until(s: Reader&, sep: u8, out: u8[>..]&) -> bool {\n    let n = s.data.len;\n    for i in s.pos..n {\n        if s.data[i] != sep {"
+  ],
+  "verifiedBounds": {
+    "full": 34,
+    "prefix": 33,
+    "previousFull": 26,
+    "previousSource": "31765ee56a5194357296e632b5341ccd62f815ff",
+    "preservedRowsSha256": "48d8f72dad6ed0bb2abc99ed671e0b04c05d5b45f39804703c407baa8d01f4ba"
+  }
 }
